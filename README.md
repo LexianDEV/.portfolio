@@ -14,16 +14,28 @@ Nuance is a content management system dedicated to distributing software updates
 <hr>
 
 <!-- GoExport Section -->
-<div style="display: flex; justify-content: center; margin-bottom: 1em;">
-    <img src="https://github.com/user-attachments/assets/73bad148-4b38-4dcd-8979-faa8e63609cc" alt="GoExport Portfolio Image 1" style="width: 30%;">
-    <img src="https://github.com/user-attachments/assets/3da4e86a-0c82-45a9-8369-200591fb77d0" alt="GoExport Portfolio Image 3" style="width: 30%;">
-    <img src="https://github.com/user-attachments/assets/3eeb6179-cbcf-438e-ab21-0dceea0a0849" alt="GoExport Portfolio Image 2" style="width: 30%;">
+<div style="display: flex; gap: 10px; justify-content: center; align-items: flex-start; margin-bottom: 1em;">
+    <img src="https://raw.githubusercontent.com/LexianDEV/.portfolio/master/img/goexport2-main.png" alt="GoExport 2 GUI main window" style="width: 45%;">
+    <img src="https://raw.githubusercontent.com/LexianDEV/.portfolio/master/img/goexport2-advanced.png" alt="GoExport 2 GUI advanced settings" style="width: 45%;">
 </div>
 
 ## GoExport
 
-GoExport is a tool for a software called **"Wrapper Offline"** (based on GoAnimate's legacy codebase, Legacy Video Maker). Its primary purpose is to export videos by recording them using FFMPEG and open source drivers, which utilize the `dshow` filters to act as screen capture.
+GoExport exports **GoAnimate** and **Wrapper: Offline** movies to MP4, MOV or MKV. It plays each movie in a Flash-enabled Chromium 87 browser and records it. **GoExport 2** is a full rework: it's portable (extract it anywhere and run it, with no installer or administrator rights) and now works on both **Windows and Linux**.
 
-This software, at the time of writing, is a Windows-exclusive command-line-based application, with a GUI hopefully coming in the future.
+A GoExport 2 release contains two programs:
 
-[Check out the website](https://goexport.lexian.dev/) and [Github](https://github.com/GoExport/GoExport/)
+- **GoExport**, the command-line tool that does all the work.
+- **GoExport-GUI**, a desktop app with presets (such as FlashThemes), a video ID browser and an Advanced panel that exposes every recording option.
+
+### What's new in 2.x
+
+- **New commands:** `record` exports a movie by recording its playback, and an alpha `export` command renders frame by frame, rebuilding the audio from the movie's XML.
+- **`doctor` command** to check whether a computer is ready to export.
+- **Automatic dependencies:** GoExport checks its bundled Chromium, ChromeDriver, Pepper Flash and FFmpeg before each export and offers to repair anything missing.
+- **Recording backends:** the built-in CaptureKit backend (application or system audio, with hardware H.264 encoding through NVENC, QSV or AMF when available) or OBS.
+- **Browser verification:** when a site shows a Cloudflare or Anubis check, GoExport pauses so you can complete it in its own browser, then resumes the export automatically.
+- **`goexport://` links:** an optional per-user URL protocol lets other apps start a recording, which you confirm before it runs.
+- **Automation-friendly:** `--json` outputs progress, completion and errors as JSON Lines for scripts and integrations.
+
+[Check out the website](https://goexport.lexian.dev/), [GitHub](https://github.com/GoExport/GoExport/tree/2.x) and the [Wiki](https://github.com/GoExport/GoExport/wiki)
