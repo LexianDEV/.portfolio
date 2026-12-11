@@ -24,14 +24,16 @@ Nuance is a content management system dedicated to distributing software updates
 
 ## GoExport
 
-GoExport exports **GoAnimate** and **Wrapper: Offline** movies to MP4, MOV or MKV. It plays each movie in a Flash-enabled Chromium 87 browser and records it. **GoExport 2** is a full rework: it's portable (extract it anywhere and run it, with no installer or administrator rights) and now works on both **Windows and Linux**.
+GoExport exports **GoAnimate** and **Wrapper: Offline** movies to video. It plays each movie in a Flash-enabled Chromium browser and records it.
 
-A GoExport 2 release contains two programs:
+**GoExport 2 is coming soon** and is currently in testing. It's a full rework: it's portable (extract it anywhere and run it, with no installer or administrator rights), runs on both **Windows and Linux**, and exports to MP4, MOV or MKV.
+
+A GoExport 2 release will contain two programs:
 
 - **GoExport**, the command-line tool that does all the work.
 - **GoExport-GUI**, a desktop app with presets (such as FlashThemes), a video ID browser and an Advanced panel that exposes every recording option.
 
-### What's new in 2.x
+### What's coming in 2.x
 
 - **New commands:** `record` exports a movie by recording its playback, and an alpha `export` command renders frame by frame, rebuilding the audio from the movie's XML.
 - **`doctor` command** to check whether a computer is ready to export.
@@ -41,4 +43,4 @@ A GoExport 2 release contains two programs:
 - **`goexport://` links:** an optional per-user URL protocol lets other apps start a recording, which you confirm before it runs.
 - **Automation-friendly:** `--json` outputs progress, completion and errors as JSON Lines for scripts and integrations.
 
-[Check out the website](https://goexport.lexian.dev/), [GitHub](https://github.com/GoExport/GoExport/tree/2.x) and the [Wiki](https://github.com/GoExport/GoExport/wiki)
+[Check out the website](https://goexport.lexian.dev/), [GitHub](https://github.com/GoExport/GoExport) (the [2.x branch](https://github.com/GoExport/GoExport/tree/2.x) has the work in progress) and the [Wiki](https://github.com/GoExport/GoExport/wiki)
