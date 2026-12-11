@@ -14,6 +14,9 @@ Nuance is a content management system dedicated to distributing software updates
 <hr>
 
 <!-- GoExport Section -->
+<div style="display: flex; justify-content: center; margin-bottom: 10px;">
+    <img src="https://raw.githubusercontent.com/LexianDEV/.portfolio/master/img/goexport2-website.png" alt="The GoExport website" style="width: 91%;">
+</div>
 <div style="display: flex; gap: 10px; justify-content: center; align-items: flex-start; margin-bottom: 1em;">
     <img src="https://raw.githubusercontent.com/LexianDEV/.portfolio/master/img/goexport2-main.png" alt="GoExport 2 GUI main window" style="width: 45%;">
     <img src="https://raw.githubusercontent.com/LexianDEV/.portfolio/master/img/goexport2-advanced.png" alt="GoExport 2 GUI advanced settings" style="width: 45%;">
